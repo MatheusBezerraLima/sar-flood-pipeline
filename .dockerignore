@@ -1,0 +1,4 @@
+gee_env/
+__pycache__/
+*.pyc
+.git/
